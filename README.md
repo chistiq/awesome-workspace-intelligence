@@ -167,6 +167,7 @@ materially stronger and interoperable with the rest of the system.
 
 - [AGENTS.md](https://agents.md/) - Defines a simple repository instruction file for guiding coding agents with project-specific setup, testing, and conventions.
 - [Claude Code Memory](https://docs.anthropic.com/en/docs/claude-code/memory) - Documents hierarchical project instructions and scoped rules that persist repository knowledge across agent sessions.
+- [Orkas](https://github.com/Orkas-AI/Orkas) - Carries repository files, project instructions, and recurring context into a local-first desktop AI workspace that coordinates agent work and produces reviewable code changes.
 
 ## Protocols and Integrations
 
