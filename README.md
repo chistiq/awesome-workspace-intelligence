@@ -91,6 +91,7 @@ materially stronger and interoperable with the rest of the system.
 
 ### Semantic and Structural Analysis
 
+- [ClickHouse Loom](https://github.com/ClickHouse/loom) - Context plane for coding agents: shared self-hosted code index (SCIP + tree-sitter call graph) linked with team memory and docs on ClickHouse (Apache-2.0, also available via `clickhouse-loom-lite`).
 - [CodeQL](https://github.com/github/codeql) - Creates queryable semantic representations of code for program analysis, security research, and cross-repository investigations.
 - [Graphify](https://github.com/Graphify-Labs/graphify) - Builds a local knowledge graph from code, documentation, schemas, and media with explainable extracted, inferred, and ambiguous edges.
 - [Joern](https://github.com/joernio/joern) - Builds code property graphs and provides a query language for analyzing program structure, data flow, and vulnerabilities.
