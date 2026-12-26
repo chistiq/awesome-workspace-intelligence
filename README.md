@@ -91,7 +91,7 @@ materially stronger and interoperable with the rest of the system.
 
 ### Semantic and Structural Analysis
 
-- [ClickHouse Loom](https://github.com/ClickHouse/loom) - Context plane for coding agents: shared self-hosted code index (SCIP + tree-sitter call graph) linked with team memory and docs on ClickHouse (Apache-2.0, also available via `clickhouse-loom-lite`).
+- [ClickHouse Loom](https://github.com/ClickHouse/loom) - Self-hosts a coding-agent context plane with persistent, code-linked memory, code indexing, document search, and MCP access (Apache-2.0).
 - [CodeQL](https://github.com/github/codeql) - Creates queryable semantic representations of code for program analysis, security research, and cross-repository investigations.
 - [Graphify](https://github.com/Graphify-Labs/graphify) - Builds a local knowledge graph from code, documentation, schemas, and media with explainable extracted, inferred, and ambiguous edges.
 - [Joern](https://github.com/joernio/joern) - Builds code property graphs and provides a query language for analyzing program structure, data flow, and vulnerabilities.
@@ -161,13 +161,13 @@ materially stronger and interoperable with the rest of the system.
 ### Repository Context
 
 - [Aider Repository Map](https://aider.chat/docs/repomap.html) - Builds a compact map of important repository symbols and relationships to fit relevant structure into an LLM context window.
-- [Continue Codebase Awareness](https://docs.continue.dev/customize/deep-dives/codebase) - Documents indexing, retrieval, embeddings, and context selection for repository-aware coding assistants.
+- [Continue Codebase Awareness](https://docs.continue.dev/guides/codebase-documentation-awareness) - Explains how Continue Agent mode uses workspace exploration, search, project rules, and MCP to work with codebase and documentation context.
 - [Repomix](https://github.com/yamadashy/repomix) - Packages selected repository content into AI-friendly files with filtering, token counting, and security checks.
 
 ### Instructions and Persistent Context
 
 - [AGENTS.md](https://agents.md/) - Defines a simple repository instruction file for guiding coding agents with project-specific setup, testing, and conventions.
-- [Claude Code Memory](https://docs.anthropic.com/en/docs/claude-code/memory) - Documents hierarchical project instructions and scoped rules that persist repository knowledge across agent sessions.
+- [Claude Code Memory](https://code.claude.com/docs/en/memory) - Explains project instructions through `CLAUDE.md` or `AGENTS.md`, scoped rules, and automatic memory across Claude Code sessions.
 - [Orkas](https://github.com/Orkas-AI/Orkas) - Carries repository files, project instructions, and recurring context into a local-first desktop AI workspace that coordinates agent work and produces reviewable code changes.
 
 ## Protocols and Integrations
