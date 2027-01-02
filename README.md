@@ -174,6 +174,7 @@ materially stronger and interoperable with the rest of the system.
 
 ### Agent and Tool Protocols
 
+- [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) - Connects multiple AI coding agents across IDE workspaces through shared MCP channels, read-cursor tracking, diff review handoffs, and mention-triggered session wakes.
 - [Model Context Protocol](https://modelcontextprotocol.io/specification/) - Standardizes how AI applications discover and consume tools, resources, prompts, and contextual data from external servers.
 
 ### Developer Tool Protocols
